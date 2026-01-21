@@ -1,0 +1,10 @@
+{
+  "loopTime": 60000,
+  "minTime_highScore": 0,
+  "minTime_midScore": 1,
+  "minTime_lowScore": 3,
+  "highScore": 4.5,
+  "midScore": 3,
+  "BaseRating": 4.5,
+  "BaseWeight": 11
+}

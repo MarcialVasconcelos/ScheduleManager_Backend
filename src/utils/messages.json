@@ -1,0 +1,109 @@
+{
+    "standard": {
+        "status": 403,
+        "message": "Plese see <github Repo> for API documentation."
+    },
+    
+    "success": {
+        "status": 200,
+        "message": "Success"
+    },
+
+    "error": {
+        "status": 500,
+        "message": "Failed to request data"},
+
+    "server": {
+        "status": 503,
+        "message": "Service unavailable, try again later"
+    },
+
+    "notFound": {
+        "status": 404,
+        "message": "Resource not found"
+    },
+
+    "unauthorized": {
+        "status": 401,
+        "message": "Unauthorized access"
+    },
+    "forbidden": {
+        "status": 403,
+        "message": "Forbidden access"
+    },
+
+    "badRequest": {
+        "status": 400,
+        "message": "Bad request, check your input"
+    },
+
+    "conflict": {
+        "status": 409,
+        "message": "Conflict, resource already exists"
+    },
+
+    "internalError": {
+        "status": 500,
+        "message": "Internal server error, please try again later"
+    },
+
+    "validationError": {
+        "status": 422,
+        "message": "Validation error, check your input"
+    },
+
+    "notImplemented": {
+        "status": 501,
+        "message": "Not implemented, feature coming soon"
+    },
+
+    "serviceUnavailable": {
+        "status": 503,
+        "message": "Service unavailable, please try again later"
+    },
+
+    "timeout": {
+        "status": 408,
+        "message": "Request timeout, please try again"
+    },
+
+    "tooManyRequests": {
+        "status": 429,
+        "message": "Too many requests, please slow down"
+    },
+
+    "gatewayTimeout": {
+        "status": 504,
+        "message": "Gateway timeout, please try again later"
+    },
+
+    "notAcceptable": {
+        "status": 406,
+        "message": "Not acceptable, check your request headers"
+    },
+
+    "unsupportedMediaType": {
+        "status": 415,
+        "message": "Unsupported media type, check your request format"
+    },
+
+    "preconditionFailed": {
+        "status": 412,
+        "message": "Precondition failed, check your request conditions"
+    },
+
+    "unprocessableEntity": {
+        "status": 422,
+        "message": "Unprocessable entity, check your request data"
+    },
+
+    "expectationFailed": {
+        "status": 417,
+        "message": "Expectation failed, check your request headers"
+    },
+
+    "movedPermanently": {
+        "status": 301,
+        "message": "Moved permanently, check the new location"
+    }
+}
